@@ -1,0 +1,9 @@
+telethon
+python-telegram-bot
+sqlalchemy
+asyncpg
+alembic
+redis
+python-dotenv
+pydantic-settings
+openai
